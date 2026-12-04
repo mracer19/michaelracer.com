@@ -1,0 +1,26 @@
+# Site settings — edit these first
+title: Michael Racer
+tagline: "Logistics and Operations Specialist · Tel Aviv"
+description: "Michael Racer, logistics and operations specialist in Tel Aviv. Résumé, portfolio, blog and contact."
+url: "https://michaelracer.com"
+baseurl: ""
+email: "michaelbracer@gmail.com"          # shown on the Contact page
+linkedin: "https://www.linkedin.com/in/michael-racer"                      # e.g. https://www.linkedin.com/in/yourname
+github: ""                        # e.g. https://github.com/yourname
+formspree_id: ""                  # optional: free contact form from formspree.io
+
+markdown: kramdown
+permalink: /blog/:year/:month/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  projects:
+    output: true
+    permalink: /portfolio/:name/
+
+exclude:
+  - README.md
+  - SETUP-GODADDY-GITHUB.md

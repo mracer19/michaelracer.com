@@ -1,0 +1,16 @@
+---
+layout: page
+title: Contact
+permalink: /contact/
+---
+<p>The best way to reach me is by email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+{% if site.linkedin != "" %}<p>Or connect on <a href="{{ site.linkedin }}">LinkedIn</a>.</p>{% endif %}
+
+{% if site.formspree_id != "" %}
+<form class="contact-form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST">
+  <label>Name <input type="text" name="name" required></label>
+  <label>Email <input type="email" name="email" required></label>
+  <label>Message <textarea name="message" rows="6" required></textarea></label>
+  <button class="button" type="submit">Send</button>
+</form>
+{% endif %}

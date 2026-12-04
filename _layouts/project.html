@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="post">
+  <h1>{{ page.title }}</h1>
+  <p class="meta">{{ page.summary }}</p>
+  {% if page.image %}<img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
+  {{ content }}
+  {% if page.link %}<p><a class="button" href="{{ page.link }}">View project →</a></p>{% endif %}
+  <p><a href="{{ '/portfolio/' | relative_url }}">← Back to portfolio</a></p>
+</article>
