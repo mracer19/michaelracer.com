@@ -7,6 +7,10 @@ baseurl: ""
 email: "michaelbracer@gmail.com"          # shown on the Contact page
 linkedin: "https://www.linkedin.com/in/michael-racer"                      # e.g. https://www.linkedin.com/in/yourname
 github: ""                        # e.g. https://github.com/yourname
+hero_subtitle:                    # shown under your name on the home page photo
+  - "Logistics & Operations"
+  - "Army Experience in Supply & Coordination"
+  - "Program Leadership & Mentorship"
 formspree_id: ""                  # optional: free contact form from formspree.io
 
 markdown: kramdown

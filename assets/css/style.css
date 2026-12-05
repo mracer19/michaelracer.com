@@ -95,3 +95,7 @@ h2{margin-top:2.2em}
 .cv-langs p:last-child{border-bottom:0}
 .cv-langs span{color:var(--muted)}
 @media print{.cv-box,.job{box-shadow:none}}
+.home-sub{--fs:clamp(2.6rem,9vw,6.5rem);position:fixed;left:50%;top:calc(46% + var(--fs) * .55 + 16px);transform:translateX(-50%);z-index:21;margin:0;width:min(92vw,900px);text-align:center;color:#fff;font-weight:600;font-size:clamp(.95rem,1.7vw,1.25rem);line-height:1.5;letter-spacing:.01em;text-shadow:0 1px 12px rgba(0,0,0,.6),0 0 2px rgba(0,0,0,.4)}
+.home-sub span{white-space:nowrap}
+.home-sub i{font-style:normal;margin:0 .6em;color:var(--accent);text-shadow:none;font-weight:800}
+@media (max-width:700px){.home-sub span{display:block}.home-sub i{display:none}}

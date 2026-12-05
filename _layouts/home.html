@@ -21,6 +21,7 @@
   </header>
 
   <h1 class="home-name" id="homeName"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+  <p class="home-sub" id="homeSub">{% for part in site.hero_subtitle %}<span>{{ part }}</span>{% unless forloop.last %}<i aria-hidden="true">|</i>{% endunless %}{% endfor %}</p>
   <a class="scroll-cue" href="#content" id="scrollCue" aria-label="Scroll down">↓</a>
 
   <div class="home-panel" id="content">

@@ -5,6 +5,7 @@
   var bar = document.getElementById('homeBar');
   var panel = document.getElementById('content');
   var cue = document.getElementById('scrollCue');
+  var sub = document.getElementById('homeSub');
   if (!name || !bar || !panel) return;
   var NAME_ROW = 58, END_SIZE = 24; // px
   var white = [255, 255, 255], ink = [26, 26, 26];
@@ -33,6 +34,7 @@
     bar.style.background = 'rgba(239,233,225,' + b + ')';
     bar.style.borderBottomColor = 'rgba(26,26,26,' + b + ')';
     bar.classList.toggle('solid', c > .5);
+    if (sub) { sub.style.opacity = String(1 - clamp(p * 3)); sub.style.transform = 'translate(-50%,' + (-window.scrollY * 0.6) + 'px)'; }
     if (cue) cue.style.opacity = String(1 - clamp(p * 4));
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
