@@ -1,32 +1,37 @@
-:root{--ink:#1d2733;--muted:#5b6b7c;--accent:#2457c5;--bg:#fff;--soft:#f3f6fa;--line:#e1e6ec}
-@media (prefers-color-scheme:dark){:root{--ink:#e7ecf2;--muted:#9fb0c2;--accent:#7aa5ff;--bg:#11161c;--soft:#1a222b;--line:#2a3440}}
+:root{--ink:#1a1a1a;--muted:#5c5c5c;--accent:#c8102e;--accent-dark:#8f0b20;--bg:#fff;--soft:#faf7f7;--line:#e4dede;color-scheme:light}
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
 a{color:var(--accent)}
 .wrap{max-width:820px;margin:0 auto;padding:0 20px}
-.site-header{border-bottom:1px solid var(--line)}
+.site-header{border-bottom:2px solid var(--ink);border-top:6px solid var(--accent)}
 .site-header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:16px}
-.brand{font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
+.brand{font-weight:800;letter-spacing:-.01em;font-size:1.15rem;color:var(--ink);text-decoration:none}
 nav a{margin-left:18px;color:var(--muted);text-decoration:none}
 nav a:hover{color:var(--accent)}
+.contact-form input:focus,.contact-form textarea:focus{outline:3px solid var(--accent);outline-offset:0}
 main{padding:40px 20px 60px}
 h1,h2,h3{line-height:1.25}
 h2{margin-top:2.2em}
 .hero{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
-.avatar{width:160px;height:160px;border-radius:50%;object-fit:cover}
+.hero>div{flex:1 1 360px}
+.avatar{width:160px;height:160px;border-radius:50%;object-fit:cover;border:3px solid var(--accent)}
 .hero h1{margin:0 0 4px;font-size:2.2rem}
 .lead{font-size:1.2rem;color:var(--muted);margin-top:0}
-.button{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;border:2px solid var(--accent);font:inherit;cursor:pointer;margin:4px 8px 4px 0}
-.button.ghost{background:transparent;color:var(--accent)}
+.button{display:inline-block;padding:11px 20px;border-radius:0;background:var(--accent);color:#fff;text-decoration:none;border:2px solid var(--ink);font:inherit;font-weight:600;letter-spacing:.02em;cursor:pointer;margin:4px 12px 8px 0;box-shadow:4px 4px 0 var(--ink);transition:transform .08s,box-shadow .08s,background .08s}
+.button:hover{background:var(--accent-dark);transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.button:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--ink)}
+.button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.button.ghost{background:#fff;color:var(--ink)}
+.button.ghost:hover{background:var(--soft)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
-.card{display:block;padding:18px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--ink);text-decoration:none}
-.card:hover{border-color:var(--accent)}
+.card{display:block;padding:18px;border:2px solid var(--ink);border-radius:0;background:#fff;color:var(--ink);text-decoration:none;border-top:5px solid var(--accent);transition:transform .08s,box-shadow .08s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
 .card h3{margin:0 0 6px}.card p{margin:0;color:var(--muted)}
 .post-list{list-style:none;padding:0}.post-list li{margin:0 0 16px}
 .meta{color:var(--muted);font-size:.9rem;margin-right:8px}
 .excerpt{color:var(--muted)}
-.project-hero{max-width:100%;border-radius:10px}
+.project-hero{max-width:100%;border:2px solid var(--ink)}
 .contact-form label{display:block;margin-bottom:14px}
-.contact-form input,.contact-form textarea{display:block;width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--bg);color:var(--ink)}
+.contact-form input,.contact-form textarea{display:block;width:100%;padding:10px;border:2px solid var(--ink);border-radius:0;font:inherit;background:var(--bg);color:var(--ink)}
 .site-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;padding:20px 0}
 @media print{.site-header,.site-footer,.button{display:none}}
