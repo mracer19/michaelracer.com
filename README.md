@@ -7,7 +7,7 @@ Personal site built with Jekyll and hosted free on GitHub Pages.
 |---|---|
 | Name, headline, email, LinkedIn/GitHub links | `_config.yml` |
 | Home page jobs (first 3 shown) | `_data/experience.yml` |
-| Home page intro / background photo | `index.html` / `assets/img/hero.jpg` |
+| Home page intro | `index.html` (background photo URL is in `.home-hero` in `assets/css/style.css`) |
 | Résumé | `resume.md` (add `assets/resume.pdf` to show a Download button) |
 | Portfolio | one Markdown file per project in `_projects/` |
 | Blog | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |

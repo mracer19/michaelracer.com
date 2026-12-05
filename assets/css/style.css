@@ -37,7 +37,11 @@ h2{margin-top:2.2em}
 @media print{.site-header,.site-footer,.button{display:none}}
 
 /* ---------- Home page: photo hero + wipe ---------- */
-.home-hero{position:fixed;inset:0;background-color:#3b4a5a;background-size:cover;background-position:center 45%;z-index:0}
+.home-hero{position:fixed;inset:0;background-color:#8a8f99;background-size:cover;background-position:center;z-index:0;
+  background-image:url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=2560&q=85&auto=format");
+  background-image:image-set(url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=2560&q=85&auto=format") 1x,url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=4288&q=85&auto=format") 2x)}
+@media (orientation:portrait){.home-hero{background-position:30% center;
+  background-image:url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1300&h=2800&fit=crop&crop=focalpoint&fp-x=.35&fp-y=.5&q=85&auto=format")}}
 .home-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,.15) 40%,rgba(0,0,0,.4) 100%)}
 .home-bar{position:fixed;top:0;left:0;right:0;z-index:20;height:96px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:10px;border-bottom:2px solid transparent;border-top:6px solid var(--accent)}
 .home-bar nav a{margin:0 11px;color:#fff;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.5);transition:color .2s}

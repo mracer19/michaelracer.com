@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
-  <link rel="preload" as="image" href="{{ '/assets/img/hero.webp' | relative_url }}?v={{ site.time | date: '%s' }}" type="image/webp">
+  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="home">
-  {% capture v %}?v={{ site.time | date: '%s' }}{% endcapture %}
-  <div class="home-hero" style="background-image:url('{{ '/assets/img/hero.jpg' | relative_url }}{{ v }}');background-image:image-set(url('{{ '/assets/img/hero.webp' | relative_url }}{{ v }}') type('image/webp'),url('{{ '/assets/img/hero.jpg' | relative_url }}{{ v }}') type('image/jpeg'))" aria-hidden="true"></div>
+  <div class="home-hero" aria-hidden="true"></div>
 
   <header class="home-bar" id="homeBar">
     <nav>
@@ -34,6 +33,7 @@
         {% if site.linkedin != "" %} · <a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
         {% if site.github != "" %} · <a href="{{ site.github }}">GitHub</a>{% endif %}
         · <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+        <br><small>Background photo by <a href="https://unsplash.com/@rparmly?utm_source=michaelracer.com&utm_medium=referral">Ross Parmly</a> on <a href="https://unsplash.com/photos/aerial-photography-of-airliner-rf6ywHVkrlY?utm_source=michaelracer.com&utm_medium=referral">Unsplash</a></small>
       </div>
     </footer>
   </div>
