@@ -1,16 +1,28 @@
 # Newest first. The home page shows the first 3 (title, company, dates, summary).
 # The Résumé page shows all of them with their bullets.
+# Set home: false to keep a job off the home page boxes.
+- title: Turnaround Coordinator & Supervisor
+  company: Laufer Aviation GHI
+  url: https://www.laufer.group/
+  location: Center District, Israel
+  dates: Nov 2026 – Present
+  summary: Managing aircraft arrivals and the unloading of baggage, freight and mail, coordinating on-time turnarounds to the OFP STD and Eurocontrol CTOT, and overseeing the loading of special goods, cargo and baggage within weight and balance limits.
+  bullets:
+    - "**Aircraft arrival and unloading:** manage aircraft arrivals and the unloading of passenger baggage, freight and mail."
+    - "**On-time turnarounds:** coordinate aircraft turnarounds to meet the OFP scheduled departure time (STD) and Eurocontrol CTOT slots."
+    - "**Loading and weight & balance:** oversee the loading and placement of special goods, cargo and baggage in line with weight and balance restrictions."
 - title: Passenger Assistant & Operations Agent
   company: Laufer Aviation GHI
   url: https://www.laufer.group/
   location: Ben Gurion Airport (TLV)
-  dates: June 2026 – Present
+  dates: June 2026 – Nov 2026
+  home: false
   summary: Guiding special-assistance passengers from check-in through security to the gate on time, preparing gates for arriving flights, and coordinating with airline staff and ground crews on last-minute schedule changes.
   bullets:
-    - "**Passenger flow and transit logistics:** guide passengers requiring special assistance through check-in, security and boarding, ensuring on-time arrival at aircraft gates."
+    - "**Passenger flow and transit logistics:** guided passengers requiring special assistance through check-in, security and boarding, ensuring on-time arrival at aircraft gates."
     - "**Gate preparation:** set up boarding gates for arriving flights to support timely turnarounds and smooth disembarkation."
-    - "**Cross-department coordination:** work directly with gate agents, airline staff and ground crews to manage last-minute schedule changes and flight updates."
-    - "**Time-sensitive operations:** maintain high standards of punctuality, safety and efficiency during high-volume shifts."
+    - "**Cross-department coordination:** worked directly with gate agents, airline staff and ground crews to manage last-minute schedule changes and flight updates."
+    - "**Time-sensitive operations:** maintained high standards of punctuality, safety and efficiency during high-volume shifts."
 - title: Operations Assistant
   company: Torah Tech
   url: https://www.torahtech.co/

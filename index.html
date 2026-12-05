@@ -6,7 +6,8 @@ title: Home
   <p class="eyebrow">{{ site.tagline }}</p>
   <h2 class="section-title">Recent Experience</h2>
   <div class="jobs">
-    {% for job in site.data.experience limit:3 %}
+    {% assign home_jobs = site.data.experience | where_exp: "j", "j.home != false" %}
+    {% for job in home_jobs limit:3 %}
     <article class="job">
       <p class="job-dates">{{ job.dates }}</p>
       <h3>{{ job.short_title | default: job.title }}</h3>
