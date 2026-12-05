@@ -140,3 +140,5 @@ bdi[lang=he],[lang=he]{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",
 .project-card-body p{margin:0 0 14px;color:var(--muted);flex:1}
 .project-card .post-card-more{color:var(--accent);border-top:2px solid var(--line)}
 .project-hero-empty{border:2px solid var(--ink);margin:10px 0 20px}
+.project-tags{margin:4px 0 18px}
+.post h2{font-size:1.2rem;margin:1.6em 0 .4em}
