@@ -1,0 +1,70 @@
+---
+layout: default
+title: Résumé
+permalink: /resume/
+---
+{% assign r = site.data.resume %}
+{% assign pdf = site.static_files | where: "path", "/assets/resume.pdf" | first %}
+<header class="cv-head">
+  <div>
+    <p class="eyebrow">Résumé</p>
+    <h1>{{ site.title }}</h1>
+    <p class="lead">{{ site.tagline }}</p>
+  </div>
+  <div class="cv-actions">
+    {% if pdf %}<a class="button" href="{{ '/assets/resume.pdf' | relative_url }}">Download PDF</a>{% endif %}
+    <a class="button ghost" href="{{ '/contact/' | relative_url }}">Contact me</a>
+  </div>
+</header>
+
+<section class="cv-summary">
+  <p>{{ r.summary }}</p>
+</section>
+
+<section class="cv-section">
+  <h2 class="cv-h">Experience</h2>
+  <div class="cv-jobs">
+    {% for job in site.data.experience %}
+    <article class="job cv-job">
+      <div class="cv-job-head">
+        <div>
+          <h3>{{ job.title }}</h3>
+          <p class="job-org">{% if job.url != "" %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %} · {{ job.location }}</p>
+        </div>
+        <p class="job-dates">{{ job.dates }}</p>
+      </div>
+      <ul>
+        {% for b in job.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+      </ul>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<div class="cv-grid">
+  <section class="cv-section">
+    <h2 class="cv-h">Education</h2>
+    {% for e in r.education %}
+    <div class="cv-box">
+      <p class="job-dates">{{ e.dates }}</p>
+      <h3>{{ e.school }}</h3>
+      <p class="job-org">{{ e.place }}</p>
+      <p>{{ e.credential }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="cv-section">
+    <h2 class="cv-h">Skills</h2>
+    {% for group in r.skills %}
+    <div class="cv-box">
+      <h3>{{ group[0] }}</h3>
+      <ul class="tags">{% for s in group[1] %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+    <h2 class="cv-h">Languages</h2>
+    <div class="cv-box cv-langs">
+      {% for l in r.languages %}<p><strong>{{ l.name }}</strong> <span>{{ l.level }}</span></p>{% endfor %}
+    </div>
+  </section>
+</div>

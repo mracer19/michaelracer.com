@@ -4,12 +4,12 @@ title: Home
 ---
 <section>
   <p class="eyebrow">{{ site.tagline }}</p>
-  <h2 class="section-title">Recent experience</h2>
+  <h2 class="section-title">Recent Experience</h2>
   <div class="jobs">
     {% for job in site.data.experience limit:3 %}
     <article class="job">
       <p class="job-dates">{{ job.dates }}</p>
-      <h3>{{ job.title }}</h3>
+      <h3>{{ job.short_title | default: job.title }}</h3>
       <p class="job-org">{% if job.url != "" %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %} · {{ job.location }}</p>
       <p>{{ job.summary }}</p>
     </article>

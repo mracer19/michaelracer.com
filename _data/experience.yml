@@ -1,19 +1,52 @@
-# The home page shows the first 3 entries. Put the newest first.
+# Newest first. The home page shows the first 3 (title, company, dates, summary).
+# The Résumé page shows all of them with their bullets.
 - title: Passenger Assistant & Operations Agent
   company: Laufer Aviation GHI
   url: https://www.laufer.group/
   location: Ben Gurion Airport (TLV)
   dates: June 2026 – Present
   summary: Guiding special-assistance passengers from check-in through security to the gate on time, preparing gates for arriving flights, and coordinating with airline staff and ground crews on last-minute schedule changes.
+  bullets:
+    - "**Passenger flow and transit logistics:** guide passengers requiring special assistance through check-in, security and boarding, ensuring on-time arrival at aircraft gates."
+    - "**Gate preparation:** set up boarding gates for arriving flights to support timely turnarounds and smooth disembarkation."
+    - "**Cross-department coordination:** work directly with gate agents, airline staff and ground crews to manage last-minute schedule changes and flight updates."
+    - "**Time-sensitive operations:** maintain high standards of punctuality, safety and efficiency during high-volume shifts."
 - title: Operations Assistant
   company: Torah Tech
   url: https://www.torahtech.co/
   location: Tel Aviv, Israel
   dates: Sept 2025 – June 2026
   summary: Running logistics and vendor relations for a gap-year program, keeping inventory stocked and trip-ready for 30 participants, and helping staff build a structured environment for incoming students.
-- title: Logistics NCO
+  bullets:
+    - "**Student support:** helped gap-year students develop educational, personal and professional skills in a growth-oriented environment."
+    - "**Logistics and vendor relations:** coordinated and prepared stocked inventory for **30 program participants**, focused on readiness for trips and events."
+    - "**Program preparedness:** worked with staff and educators to build a structured, orderly environment for incoming students."
+- title: Logistics NCO (מש"ק לוגיסטיקה)
+  short_title: Logistics NCO
   company: Israel Defense Forces
   url: ""
   location: Israel
   dates: April 2024 – Oct 2025
   summary: Managing the supply chain for a 250-soldier battalion, keeping equipment and munitions records in military ERP software at 100% inventory accuracy, and owning gear from acquisition to distribution.
+  bullets:
+    - "Logistics Command Sergeant during mandatory service (סדיר), managing supply chains for a battalion of **250 soldiers**."
+    - "Operated and maintained unit equipment and munitions databases in military ERP software, ensuring **100% inventory accuracy**."
+    - "Managed the end-to-end lifecycle of battalion gear, including acquisition, storage and distribution of supplies."
+- title: Project Intern
+  company: FlightOps
+  url: https://www.flightops.io/
+  location: Herzliya, Israel
+  dates: Oct 2022 – June 2023
+  bullets:
+    - "**Fleet-management testing:** organized project goals and logistics to secure critical testing phases for autonomous flight operations."
+    - "**End-user application testing:** worked with drone-delivery software workflows to validate reliability before deployment."
+    - "**Documentation:** identified and reported technical defects in project documentation to streamline workflows and troubleshooting."
+- title: Shift Manager
+  company: Yalla! Teaneck
+  url: ""
+  location: Teaneck, NJ
+  dates: Nov 2021 – Sept 2022
+  bullets:
+    - "**Transactions and customer service:** maintained high standards of client relations, cash handling and issue resolution during high-volume shifts."
+    - "**Order fulfillment:** prepared small and large orders under tight time constraints to keep the kitchen running efficiently."
+    - "**Team delegation:** distributed responsibilities, monitored workflow and coordinated team performance."
