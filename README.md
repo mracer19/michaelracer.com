@@ -10,7 +10,7 @@ Personal site built with Jekyll and hosted free on GitHub Pages.
 | Résumé | `resume.md` (add `assets/resume.pdf` to show a Download button) |
 | Portfolio | one Markdown file per project in `_projects/` |
 | Blog | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |
-| Photo | replace `assets/img/headshot.svg` (or add `headshot.jpg` and update `index.html`) |
+| Photo | replace `assets/img/headshot.jpg` |
 | Colors / fonts | `assets/css/style.css` |
 
 Commits to `main` publish automatically in 1–2 minutes.
