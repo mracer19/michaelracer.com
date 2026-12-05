@@ -3,12 +3,18 @@ layout: page
 title: Portfolio
 permalink: /portfolio/
 ---
-<p>A selection of projects. Click any card for details.</p>
-<div class="cards">
-  {% for p in site.projects %}
-  <a class="card" href="{{ p.url | relative_url }}">
-    <h3>{{ p.title }}</h3>
-    <p>{{ p.summary }}</p>
+<div class="project-cards">
+  {% assign projects = site.projects | sort: "order" %}
+  {% for p in projects %}
+  <a class="project-card" href="{{ p.url | relative_url }}">
+    <div class="project-thumb">
+      {% if p.image and p.image != "" %}<img src="{{ p.image | relative_url }}" alt="{{ p.title }} screenshot" loading="lazy">{% else %}<span>Screenshot coming soon</span>{% endif %}
+    </div>
+    <div class="project-card-body">
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.summary }}</p>
+      <span class="post-card-more">View project →</span>
+    </div>
   </a>
   {% endfor %}
 </div>
