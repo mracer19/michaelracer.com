@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  {% feed_meta %}
+  <link rel="preload" as="image" href="{{ '/assets/img/hero.jpg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="home">
+  <div class="home-hero" style="background-image:url('{{ '/assets/img/hero.jpg' | relative_url }}')" aria-hidden="true"></div>
+
+  <header class="home-bar" id="homeBar">
+    <nav>
+      <a href="{{ '/resume/' | relative_url }}">Résumé</a>
+      <a href="{{ '/portfolio/' | relative_url }}">Portfolio</a>
+      <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </header>
+
+  <h1 class="home-name" id="homeName"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+  <a class="scroll-cue" href="#content" id="scrollCue" aria-label="Scroll down">↓</a>
+
+  <div class="home-panel" id="content">
+    <main class="wrap">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        © {{ 'now' | date: '%Y' }} {{ site.title }}
+        {% if site.linkedin != "" %} · <a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
+        {% if site.github != "" %} · <a href="{{ site.github }}">GitHub</a>{% endif %}
+        · <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      </div>
+    </footer>
+  </div>
+  <script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+</body>
+</html>

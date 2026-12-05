@@ -1,32 +1,33 @@
 ---
-layout: default
+layout: home
 title: Home
 ---
-<section class="hero">
-  <img class="avatar" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Photo of {{ site.title }}">
-  <div>
-    <h1>Hi, I'm Michael.</h1>
-    <p class="lead">{{ site.tagline }}</p>
-    <p>I'm a logistics and operations specialist based in Tel Aviv. I served as a Logistics NCO in the IDF, running supply chains for a 250-soldier battalion with 100% inventory accuracy, and today I work in airport operations at Ben Gurion Airport. I like keeping people, gear and schedules moving on time.</p>
-    <p>
-      <a class="button" href="{{ '/resume/' | relative_url }}">See my résumé</a>
-      <a class="button ghost" href="{{ '/contact/' | relative_url }}">Get in touch</a>
-    </p>
-  </div>
-</section>
-
 <section>
-  <h2>Featured work</h2>
-  <div class="cards">
-    {% for p in site.projects limit:3 %}
-    <a class="card" href="{{ p.url | relative_url }}">
-      <h3>{{ p.title }}</h3>
-      <p>{{ p.summary }}</p>
-    </a>
+  <p class="eyebrow">{{ site.tagline }}</p>
+  <h2 class="section-title">Recent experience</h2>
+  <div class="jobs">
+    {% for job in site.data.experience limit:3 %}
+    <article class="job">
+      <p class="job-dates">{{ job.dates }}</p>
+      <h3>{{ job.title }}</h3>
+      <p class="job-org">{% if job.url != "" %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %} · {{ job.location }}</p>
+      <p>{{ job.summary }}</p>
+    </article>
     {% endfor %}
   </div>
+  <p><a class="button" href="{{ '/resume/' | relative_url }}">Full résumé</a></p>
 </section>
 
+<section class="about">
+  <img class="avatar" src="{{ '/assets/img/headshot.jpg' | relative_url }}" alt="Photo of {{ site.title }}">
+  <div>
+    <h2>About me</h2>
+    <p>I'm a logistics and operations specialist based in Tel Aviv. I served as a Logistics NCO in the IDF, running supply chains for a 250-soldier battalion with 100% inventory accuracy, and today I work in airport operations at Ben Gurion Airport. I like keeping people, gear and schedules moving on time.</p>
+    <p><a class="button ghost" href="{{ '/contact/' | relative_url }}">Get in touch</a></p>
+  </div>
+</section>
+
+{% if site.posts.size > 0 %}
 <section>
   <h2>Latest posts</h2>
   <ul class="post-list">
@@ -35,3 +36,4 @@ title: Home
     {% endfor %}
   </ul>
 </section>
+{% endif %}
