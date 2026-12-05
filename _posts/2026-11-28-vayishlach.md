@@ -19,4 +19,4 @@ I want to conclude with a verse our tour guide, Eytan Rund, rightly calls the mo
 
 <p class="signoff"><bdi lang=he>שבת שלום</bdi></p>
 
-<p class="post-note">Eytan Rund is a professional, certified tour guide who does incredible tours all over Israel. He can be reached via his WhatsApp (+972 54-626-6896). To view him on Instagram: @eytanrund</p>
+<p class="post-note">Eytan Rund is a professional, certified tour guide who does incredible tours all over Israel. To view him on Instagram: @eytanrund</p>
