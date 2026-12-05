@@ -5,11 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
-  <link rel="preload" as="image" href="{{ '/assets/img/hero.jpg' | relative_url }}">
+  <link rel="preload" as="image" href="{{ '/assets/img/hero.webp' | relative_url }}?v={{ site.time | date: '%s' }}" type="image/webp">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body class="home">
-  <div class="home-hero" style="background-image:url('{{ '/assets/img/hero.jpg' | relative_url }}')" aria-hidden="true"></div>
+  {% capture v %}?v={{ site.time | date: '%s' }}{% endcapture %}
+  <div class="home-hero" style="background-image:url('{{ '/assets/img/hero.jpg' | relative_url }}{{ v }}');background-image:image-set(url('{{ '/assets/img/hero.webp' | relative_url }}{{ v }}') type('image/webp'),url('{{ '/assets/img/hero.jpg' | relative_url }}{{ v }}') type('image/jpeg'))" aria-hidden="true"></div>
 
   <header class="home-bar" id="homeBar">
     <nav>
