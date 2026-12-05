@@ -99,3 +99,30 @@ h2{margin-top:2.2em}
 .home-sub span{white-space:nowrap}
 .home-sub i{font-style:normal;margin:0 .6em;color:var(--accent);text-shadow:none;font-weight:800}
 @media (max-width:700px){.home-sub span{display:block}.home-sub i{display:none}}
+
+/* ---------- Blog ---------- */
+:root{--blue:#105ac8;--blue-dark:#0b3f8c}
+bdi[lang=he],[lang=he]{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",Arial,sans-serif}
+.blog-intro{color:var(--muted);margin-top:-.4em}
+.post-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-top:24px}
+.post-card{display:flex;flex-direction:column;padding:20px;background:var(--blue);color:#fff;text-decoration:none;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:transform .08s,box-shadow .08s,background .08s}
+.post-card:hover{background:var(--blue-dark);transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
+.post-card:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+.post-card h3{margin:4px 0 10px;font-size:1.25rem;line-height:1.25}
+.post-card .post-card-parsha{color:#cfe0ff}
+.post-card-parsha{margin:0;font-size:.82rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+.post-card-excerpt{margin:0 0 16px;font-size:.95rem;line-height:1.55;color:#e8f0ff;flex:1}
+.post-card-more{font-weight:700;font-size:.9rem;border-top:2px solid rgba(255,255,255,.35);padding-top:10px}
+.post-head{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:24px;border-top:6px solid var(--blue);padding-top:16px}
+.post-head h1{margin:4px 0 0;font-size:2.2rem}
+.rtl-title{text-align:left}
+.post-body{font-size:1.08rem;line-height:1.8}
+.post-body p{margin:0 0 1.15em}
+.post-body .signoff{font-weight:700;font-size:1.2rem;margin-top:1.6em}
+.post-body .post-note{font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:12px}
+.post-nav{display:flex;justify-content:space-between;gap:16px;margin:36px 0 20px}
+.post-nav-link{display:flex;flex-direction:column;padding:10px 14px;border:2px solid var(--ink);background:var(--surface);color:var(--ink);text-decoration:none;box-shadow:3px 3px 0 var(--ink);min-width:150px}
+.post-nav-link.next{text-align:right;margin-left:auto}
+.post-nav-link small{color:var(--muted);font-weight:600}
+.post-nav-link span{font-weight:700;color:var(--blue)}
+.post-nav-link:hover{border-color:var(--blue)}

@@ -14,7 +14,8 @@ hero_subtitle:                    # shown under your name on the home page photo
 formspree_id: ""                  # optional: free contact form from formspree.io
 
 markdown: kramdown
-permalink: /blog/:year/:month/:title/
+permalink: /blog/:title/
+future: true   # publish posts dated ahead (each post is dated to its Shabbat)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

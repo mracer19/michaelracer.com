@@ -1,9 +1,20 @@
 ---
 layout: default
 ---
+{% assign posts = site.posts | reverse %}
+{% for p in posts %}{% if p.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
 <article class="post">
-  <h1>{{ page.title }}</h1>
-  <p class="meta">{{ page.date | date: "%B %-d, %Y" }}</p>
-  {{ content }}
-  <p><a href="{{ '/blog/' | relative_url }}">← All posts</a></p>
+  <header class="post-head">
+    <p class="post-card-parsha"><bdi lang=he>{{ page.parsha }}</bdi>{% if page.parsha_en %} · {{ page.parsha_en }}{% endif %}</p>
+    <h1{% if page.title_rtl %} dir="rtl" lang="he" class="rtl-title"{% endif %}>{{ page.title }}</h1>
+  </header>
+  <div class="post-body">
+    {{ content }}
+  </div>
+  <nav class="post-nav">
+    {% if i > 0 %}{% assign p = posts[prev_i] %}<a class="post-nav-link" href="{{ p.url | relative_url }}"><small>← Previous</small><span><bdi lang=he>{{ p.parsha }}</bdi></span></a>{% else %}<span></span>{% endif %}
+    {% if next_i < posts.size %}{% assign p = posts[next_i] %}<a class="post-nav-link next" href="{{ p.url | relative_url }}"><small>Next →</small><span><bdi lang=he>{{ p.parsha }}</bdi></span></a>{% endif %}
+  </nav>
+  <p><a class="button ghost" href="{{ '/blog/' | relative_url }}">← All posts</a></p>
 </article>
