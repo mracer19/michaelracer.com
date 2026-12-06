@@ -1,6 +1,6 @@
 # Site settings — edit these first
 title: Michael Racer
-tagline: "Logistics and Operations Specialist · Tel Aviv"
+tagline: "Logistics and Operations Specialist · Tel-Aviv"
 description: "Michael Racer, logistics and operations specialist in Tel Aviv. Résumé, portfolio, blog and contact."
 url: "https://michaelracer.com"
 baseurl: ""
@@ -9,8 +9,8 @@ linkedin: "https://www.linkedin.com/in/michael-racer"                      # e.g
 github: ""                        # e.g. https://github.com/yourname
 hero_subtitle:                    # shown under your name on the home page photo
   - "Logistics & Operations"
-  - "Army Experience in Supply & Coordination"
-  - "Program Leadership & Mentorship"
+  - "Army Experience"
+  - "Leadership & Mentorship"
 formspree_id: ""                  # optional: free contact form from formspree.io
 
 markdown: kramdown
