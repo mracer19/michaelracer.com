@@ -3,9 +3,9 @@ layout: page
 title: Blog
 permalink: /blog/
 ---
-<p class="blog-intro">Weekly thoughts on the parsha, from leadership and logistics to Aliyah and growth.</p>
+<p class="blog-intro">Thoughts on Leadership to Torah and Aliyah</p>
 <div class="post-cards">
-  {% assign posts = site.posts | reverse %}
+  {% assign posts = site.posts %}
   {% for post in posts %}
   <a class="post-card" href="{{ post.url | relative_url }}">
     <p class="post-card-parsha"><bdi lang=he>{{ post.parsha }}</bdi>{% if post.parsha_en %} · {{ post.parsha_en }}{% endif %}</p>
