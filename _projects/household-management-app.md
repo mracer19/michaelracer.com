@@ -24,3 +24,4 @@ I am currently still rolling out updates to help make the Household Management A
 - **Sinking Reserve Pool:** Set money aside over time for larger or irregular costs, so they're covered when they come up.
 - **Automatic Shopping List:** The app builds the shopping list from what's running low. At the end of a trip, enter the amounts and prices to restock the pantry, and the trip is logged as an expense with its total.
 - **Set-Up Wizard:** Customize and personalize the app to work how you need.
+- **Sharing Households:** Invite family members to the household so they can see expenses and update the pantry too
