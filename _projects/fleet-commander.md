@@ -7,11 +7,13 @@ image: ""        # add a screenshot later, e.g. /assets/img/projects/fleet-comma
 link: ""
 tags: [Game design, Aviation, Logistics, Built with Claude]
 ---
-## What it is
-Fleet Commander is a board game about managing an aviation logistics operation. It grew out of two of my interests: the world of aviation and my passion for logistics.
+## What Is It?
+Fleet Commander is a digital board game about managing an aviation logistics operation. Fly passengers for money, buy new fleets or upgrade old ones, and race to complete the most routes.
 
-## My role
-I came up with the concept and the core mechanics of the game, then worked with Claude AI on the design.
+## Why and How was it Made?
+Over a lunch discussion with my friends, we wanted to come up with a strategy game similar to Risk, but with more depth. As I was just starting out my job at the airport, we based the game around managing airline fleets and using passengers flown as a way to build money. We worked out how the game would play and solutions to different scenarios that may come up. I wrote up the core mechanics of the game--phase and turn cycling, passenger maximums and airports, and disaster cards to mix things up. I had then left it aside as a concept for a few months.
+
+I later came back to the document and wanted to take the game from just a concept to a playable prototype. I worked with Claude to write out what was missing or did not work 100% in the concept of the game, found and implemented solutions, and designed the key piece to the game--the board. I used CLaude to design the Jet-Age style of the game and all the pieces and cards to go with it. Then I built a digital prototype, with bot opponents programed to certain strategies to help play-test the game.
 
 ## Key features
 - **Jet-Age design:** the look and feel of the game draws on the classic Jet Age of aviation.
