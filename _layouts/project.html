@@ -6,7 +6,7 @@ layout: default
   <p class="lead">{{ page.summary }}</p>
   {% if page.link and page.link != "" %}{% assign ext = page.link | slice: 0, 4 %}<p class="project-cta"><a class="button" href="{% if ext == "http" %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ page.link_label | default: "View project →" }}</a></p>{% endif %}
   {% if page.tags %}<ul class="tags project-tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
-  {% assign imgs = page.images | default: page.image | default: empty %}{% if imgs == "" %}{% assign imgs = empty %}{% elsif imgs.first == nil %}{% assign imgs = imgs | split: "|" %}{% endif %}
+  {% assign imgs = page.images | default: empty %}{% if imgs.size == 0 and page.image and page.image != "" %}{% assign imgs = page.image | split: "|" %}{% endif %}
   {% if imgs.size > 0 %}{% include carousel.html imgs=imgs alt=page.title %}{% else %}<div class="project-thumb project-hero-empty"><span>Screenshots coming soon</span></div>{% endif %}
   {{ content }}
   {% if page.link and page.link != "" %}{% assign ext = page.link | slice: 0, 4 %}<p><a class="button" href="{% if ext == "http" %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ page.link_label | default: "View project →" }}</a></p>{% endif %}

@@ -8,7 +8,7 @@ permalink: /portfolio/
   {% for p in projects %}
   <a class="project-card" href="{{ p.url | relative_url }}">
     <div class="project-thumb">
-      {% assign thumb = p.images | default: p.image %}{% if thumb.first %}{% assign thumb = thumb.first %}{% endif %}{% if thumb and thumb != "" %}<img src="{{ thumb | relative_url }}" alt="{{ p.title }} screenshot" loading="lazy">{% else %}<span>Screenshot coming soon</span>{% endif %}
+      {% assign thumb = p.images | first | default: p.image %}{% if thumb and thumb != "" %}<img src="{{ thumb | relative_url }}" alt="{{ p.title }} screenshot" loading="lazy">{% else %}<span>Screenshot coming soon</span>{% endif %}
     </div>
     <div class="project-card-body">
       <h3>{{ p.title }}</h3>

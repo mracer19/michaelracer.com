@@ -3,7 +3,7 @@ layout: project
 title: Fleet Commander
 order: 1
 summary: "An aviation logistics management board game with a Jet-Age design and strategic bot opponents."
-images:
+image:
   - /assets/img/projects/Empty-Board.png
   - /assets/img/projects/First-Round-1.png
   - /assets/img/projects/First-Round-2.png
