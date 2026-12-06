@@ -3,7 +3,18 @@ layout: project
 title: Household Management App
 order: 2
 summary: "A web app to budget, track expenses, and manage a household's pantry inventory."
-image: ""        # add a screenshot later, e.g. /assets/img/projects/household-app.png
+images:
+  - /assets/img/projects/Overview.png
+  - /assets/img/projects/Wizard-1.png
+  - /assets/img/projects/Wizard-2.png
+  - /assets/img/projects/Wizard-3.png
+  - /assets/img/projects/Budget-Tab.png
+  - /assets/img/projects/Utility-Pool.png
+  - /assets/img/projects/Expense-Log.png
+  - /assets/img/projects/Pantry.png
+  - /assets/img/projects/Restock.png
+  - /assets/img/projects/Recipes.png
+  - /assets/img/projects/Previous-Cycle.png
 link: "https://inventory-and-budget.web.app/"
 link_label: "Open the app →"
 tags: [Web app, Budgeting, Inventory, Built with Gemini & Claude]
