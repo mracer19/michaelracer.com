@@ -1,0 +1,13 @@
+{% comment %} Screenshot carousel. Pass imgs (array of paths) and alt. {% endcomment %}
+<div class="carousel" data-carousel>
+  <div class="carousel-track">
+    {% for src in include.imgs %}
+    <figure class="carousel-slide"><img src="{{ src | relative_url }}" alt="{{ include.alt }} screenshot {{ forloop.index }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"></figure>
+    {% endfor %}
+  </div>
+  {% if include.imgs.size > 1 %}
+  <button class="carousel-btn prev" type="button" aria-label="Previous screenshot">←</button>
+  <button class="carousel-btn next" type="button" aria-label="Next screenshot">→</button>
+  <div class="carousel-dots">{% for src in include.imgs %}<button type="button" aria-label="Screenshot {{ forloop.index }}"></button>{% endfor %}</div>
+  {% endif %}
+</div>
