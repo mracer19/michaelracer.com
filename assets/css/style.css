@@ -142,3 +142,6 @@ bdi[lang=he],[lang=he]{font-family:"Noto Sans Hebrew","Arial Hebrew","Segoe UI",
 .project-hero-empty{border:2px solid var(--ink);margin:10px 0 20px}
 .project-tags{margin:4px 0 18px}
 .post h2{font-size:1.2rem;margin:1.6em 0 .4em}
+
+/* ---------- Recent Experience Edit ---------- */
+@media (min-width:1000px){.jobs{width:min(1100px,94vw);position:relative;left:50%;transform:translateX(-50%)}}
