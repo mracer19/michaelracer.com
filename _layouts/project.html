@@ -4,9 +4,10 @@ layout: default
 <article class="post">
   <h1>{{ page.title }}</h1>
   <p class="lead">{{ page.summary }}</p>
+  {% if page.link and page.link != "" %}{% assign ext = page.link | slice: 0, 4 %}<p class="project-cta"><a class="button" href="{% if ext == "http" %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}"{% if ext == "http" %} target="_blank" rel="noopener"{% endif %}>{{ page.link_label | default: "View project →" }}</a></p>{% endif %}
   {% if page.tags %}<ul class="tags project-tags">{% for t in page.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
   {% if page.image and page.image != "" %}<img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.title }} screenshot">{% else %}<div class="project-thumb project-hero-empty"><span>Screenshots coming soon</span></div>{% endif %}
   {{ content }}
-  {% if page.link and page.link != "" %}<p><a class="button" href="{{ page.link }}" target="_blank" rel="noopener">{{ page.link_label | default: "View project →" }}</a></p>{% endif %}
+  {% if page.link and page.link != "" %}{% assign ext = page.link | slice: 0, 4 %}<p><a class="button" href="{% if ext == "http" %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}"{% if ext == "http" %} target="_blank" rel="noopener"{% endif %}>{{ page.link_label | default: "View project →" }}</a></p>{% endif %}
   <p><a class="button ghost" href="{{ '/portfolio/' | relative_url }}">← Back to portfolio</a></p>
 </article>

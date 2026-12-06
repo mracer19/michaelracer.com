@@ -4,7 +4,8 @@ title: Fleet Commander
 order: 1
 summary: "An aviation logistics management board game with a Jet-Age design and strategic bot opponents."
 image: ""        # add a screenshot later, e.g. /assets/img/projects/fleet-commander.png
-link: ""
+link: "/play/fleet-commander/"
+link_label: "Play the game →"
 tags: [Game Design, Aviation, Logistics, Built with Claude]
 ---
 ## What Is It?
